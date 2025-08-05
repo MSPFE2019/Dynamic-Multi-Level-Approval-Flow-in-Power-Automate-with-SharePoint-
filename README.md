@@ -185,20 +185,3 @@ union(
   * Comments and status updated properly
 
 ---
-
-## 🔐 7. GCC Tenant Notes
-
-If you're in a **GCC** or government cloud:
-
-* Use endpoint: [https://gov.flow.microsoft.us](https://gov.flow.microsoft.us)
-* Ensure all connectors used are **GCC-compliant**
-
----
-
-## ❓ Need Help Next?
-
-Would you like to:
-
-* Auto-escalate if no response in X days?
-* Limit approval to only 2-3 levels?
-* Save approver responses in another SharePoint list?
