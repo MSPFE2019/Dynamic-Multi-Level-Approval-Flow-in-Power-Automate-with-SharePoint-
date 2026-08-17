@@ -185,3 +185,8 @@ union(
   * Comments and status updated properly
 
 ---
+
+> **Throttling/Pagination note:** The **Get Items** action in SharePoint retrieves up to 100 items by default. If your Approvers list or Request list exceeds 100 rows, set the **Top Count** in the Get Items action or enable pagination in the action settings (Settings → Pagination → Threshold) to retrieve all rows. For large lists, also consider OData `$filter` queries to limit results. See [Work with large lists in Power Automate](https://learn.microsoft.com/en-us/power-automate/sharepoint-overview).
+
+> **Supported Cloud:** Commercial (GCC environments — verify SharePoint and Approvals connector availability at [Power Platform for US Government](https://learn.microsoft.com/en-us/power-platform/admin/powerapps-us-government)).  
+> **Last validated:** 2026-08-17. Confirm current Power Automate action behavior in [Microsoft documentation](https://learn.microsoft.com/en-us/power-automate/).
